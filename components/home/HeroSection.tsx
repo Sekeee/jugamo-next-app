@@ -21,7 +21,7 @@ export default function HeroSection() {
           {/* Badge */}
           <div className="mb-6 inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-1.5 text-sm backdrop-blur-sm">
             <GraduationCap className="h-4 w-4 text-accent" />
-            <span>モンゴル日本同窓会</span>
+            <span>帰国留学生会</span>
           </div>
 
           {/* Heading */}
@@ -31,7 +31,7 @@ export default function HeroSection() {
           <p className="mt-3 text-xl font-medium text-white/90 sm:text-2xl">
             {lang === "mn"
               ? "Монгол дахь Японд сургууль төгсөгчдийн нийгэмлэг"
-              : "在モンゴル日本留学同窓会"}
+              : "帰国留学生会"}
           </p>
 
           {/* Description */}
