@@ -50,7 +50,7 @@ export default function HeroSection() {
               </p>
             </div>
             <div>
-              <p className="text-3xl font-bold text-accent">10+</p>
+              <p className="text-3xl font-bold text-accent">30+</p>
               <p className="mt-1 text-sm text-white/60">
                 {lang === "mn" ? "Жилийн түүх" : "年の歴史"}
               </p>

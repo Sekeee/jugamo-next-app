@@ -1,4 +1,4 @@
-import Image from "next/image";
+import ImageWithFallback from "@/components/ui/ImageWithFallback";
 import { books } from "@/data/books";
 import SectionHeading from "@/components/ui/SectionHeading";
 import { BookOpen } from "lucide-react";
@@ -24,12 +24,13 @@ export default function BooksPage() {
             <div key={book.id} className="group">
               {/* Cover */}
               <div className="relative mx-auto aspect-[3/4] w-full overflow-hidden rounded-xl shadow-md transition-all duration-300 group-hover:-translate-y-2 group-hover:shadow-2xl">
-                <Image
+                <ImageWithFallback
                   src={book.cover}
                   alt={book.title}
                   fill
                   className="object-cover"
                   sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
+                  fallbackSrc="https://placehold.co/300x400/1B365D/ffffff?text=Ном"
                 />
                 {/* Hover overlay with description */}
                 <div className="absolute inset-0 flex items-end bg-gradient-to-t from-black/80 via-black/30 to-transparent p-4 opacity-0 transition-opacity duration-300 group-hover:opacity-100">

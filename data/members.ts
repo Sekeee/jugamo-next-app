@@ -7,7 +7,7 @@ export const boardMembers: Member[] = [
     nameJp: "B. バトバヤル",
     role: "Ерөнхийлөгч",
     roleJp: "会長",
-    image: "https://placehold.co/200x200/1B365D/ffffff?text=ББ",
+    image: "/images/members/batbayar.jpg",
     bio: "Токио их сургуульд суралцаж төгссөн. 2010 оноос хойш Жугамо нийгэмлэгийн ерөнхийлөгчөөр ажиллаж байна.",
   },
   {
@@ -16,7 +16,7 @@ export const boardMembers: Member[] = [
     nameJp: "Z. スガル",
     role: "Гүйцэтгэх захирал",
     roleJp: "事務局長",
-    image: "https://placehold.co/200x200/C41E3A/ffffff?text=ЗС",
+    image: "/images/members/sugar.jpg",
     bio: "Осака их сургуульд магистрын зэрэг хамгаалсан. Нийгэмлэгийн өдөр тутмын үйл ажиллагааг удирдан зохион байгуулдаг.",
   },
   {
@@ -25,7 +25,7 @@ export const boardMembers: Member[] = [
     nameJp: "D. オユントヤ",
     role: "Удирдах зөвлөлийн гишүүн",
     roleJp: "理事",
-    image: "https://placehold.co/200x200/D4A843/ffffff?text=ДО",
+    image: "/images/members/oyuntuyaa.jpg",
     bio: "Киото их сургуульд докторын зэрэг хамгаалсан. Боловсрол, судалгааны чиглэлээр хариуцан ажилладаг.",
   },
   {
@@ -34,7 +34,7 @@ export const boardMembers: Member[] = [
     nameJp: "G. エンフバータル",
     role: "Удирдах зөвлөлийн гишүүн",
     roleJp: "理事",
-    image: "https://placehold.co/200x200/1B365D/ffffff?text=ГЭ",
+    image: "/images/members/enkhbaatar.jpg",
     bio: "Тоохоку их сургуульд инженерийн чиглэлээр суралцсан. Бизнес хамтын ажиллагааны хэсгийг хариуцдаг.",
   },
   {
@@ -43,7 +43,7 @@ export const boardMembers: Member[] = [
     nameJp: "M. サラントヤ",
     role: "Зохицуулах зөвлөлийн дарга",
     roleJp: "調整委員長",
-    image: "https://placehold.co/200x200/C41E3A/ffffff?text=МС",
+    image: "/images/members/sarantuyaa.jpg",
     bio: "Нагоя их сургуульд суралцсан. Соёл, урлагийн арга хэмжээг зохион байгуулах ажлыг хариуцдаг.",
   },
   {
@@ -52,7 +52,7 @@ export const boardMembers: Member[] = [
     nameJp: "T. ボロルマー",
     role: "Хяналтын зөвлөлийн дарга",
     roleJp: "監査委員長",
-    image: "https://placehold.co/200x200/D4A843/ffffff?text=ТБ",
+    image: "/images/members/bolormaa.jpg",
     bio: "Хоккайдо их сургуульд эдийн засгийн чиглэлээр суралцсан. Нийгэмлэгийн санхүүгийн хяналтыг хариуцдаг.",
   },
   {
@@ -61,7 +61,7 @@ export const boardMembers: Member[] = [
     nameJp: "E. エンフサイハン",
     role: "Мэдээлэл, харилцааны менежер",
     roleJp: "広報担当",
-    image: "https://placehold.co/200x200/1B365D/ffffff?text=ЭЭ",
+    image: "/images/members/enkhsaikhan.jpg",
     bio: "Цукуба их сургуульд суралцсан. Нийгэмлэгийн мэдээлэл, сурталчилгааны ажлыг хариуцдаг.",
   },
 ];

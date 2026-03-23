@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import ImageWithFallback from "@/components/ui/ImageWithFallback";
 import Link from "next/link";
 import { activities } from "@/data/activities";
 import SectionHeading from "@/components/ui/SectionHeading";
@@ -32,12 +32,13 @@ export default function ActivitiesPreview() {
             className="group relative col-span-1 overflow-hidden rounded-xl lg:col-span-2 lg:row-span-2"
           >
             <div className="relative aspect-[16/9] lg:aspect-auto lg:h-full">
-              <Image
+              <ImageWithFallback
                 src={highlighted[0].image}
                 alt={lang === "mn" ? highlighted[0].title : (highlighted[0].titleJp || highlighted[0].title)}
                 fill
                 className="object-cover transition-transform duration-500 group-hover:scale-105"
                 sizes="(max-width: 1024px) 100vw, 66vw"
+                fallbackSrc="https://placehold.co/800x400/1B365D/ffffff?text=JUGAMO"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent" />
               <div className="absolute bottom-0 left-0 p-6 sm:p-8">
@@ -73,12 +74,13 @@ export default function ActivitiesPreview() {
               className="group relative overflow-hidden rounded-xl"
             >
               <div className="relative aspect-[16/10]">
-                <Image
+                <ImageWithFallback
                   src={activity.image}
                   alt={lang === "mn" ? activity.title : (activity.titleJp || activity.title)}
                   fill
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                   sizes="(max-width: 1024px) 100vw, 33vw"
+                  fallbackSrc="https://placehold.co/800x400/1B365D/ffffff?text=JUGAMO"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
                 <div className="absolute bottom-0 left-0 p-5">

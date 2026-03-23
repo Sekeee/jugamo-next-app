@@ -8,7 +8,7 @@ export const activities: Activity[] = [
     titleJp: "ハイキング2024",
     description:
       "Жугамо нийгэмлэгийн жил бүрийн уламжлалт явган аялал. Гишүүд хамтдаа байгалийн үзэсгэлэнт газраар аялж, хоорондоо ойртдог уламжлалтай.",
-    image: "https://placehold.co/800x400/1B365D/ffffff?text=Hiking+2024",
+    image: "/images/activities/yavgan-ayalal-2024.jpg",
     date: "2024-09-15",
     location: "Тэрэлж, Улаанбаатар",
   },
@@ -19,7 +19,7 @@ export const activities: Activity[] = [
     titleJp: "インドアスポーツデー",
     description:
       "Баскетбол, волейбол, бадминтон зэрэг спортын төрлүүдээр өрсөлдөж, гишүүдийн хоорондын нөхөрлөлийг бэхжүүлэх зорилготой өдөрлөг.",
-    image: "https://placehold.co/800x400/C41E3A/ffffff?text=Indoor+Sports",
+    image: "/images/activities/indoor-sport-2024.jpg",
     date: "2024-03-30",
     location: "Спорт ордон, Улаанбаатар",
   },
@@ -30,7 +30,7 @@ export const activities: Activity[] = [
     titleJp: "JICAホームステイプログラム",
     description:
       "JICA-н сайн дурын Япон ажилчдад зориулсан 1 шөнө 2 өдрийн Улаанбаатар дахь Homestay хөтөлбөр. Монгол гэр бүлд зочлон соёлын солилцоо хийнэ.",
-    image: "https://placehold.co/800x400/D4A843/ffffff?text=JICA+Homestay",
+    image: "/images/activities/jica-homestay-2024.jpg",
     date: "2024-05-20",
     location: "Улаанбаатар хот",
   },
@@ -41,7 +41,7 @@ export const activities: Activity[] = [
     titleJp: "モンゴル・日本ビジネス協力セミナー",
     description:
       "Монгол-Японы бизнесийн хамтын ажиллагааг хөгжүүлэх зорилготой семинар. Япон компаниудтай хамтран ажиллах боломжуудыг хэлэлцнэ.",
-    image: "https://placehold.co/800x400/1B365D/ffffff?text=Business+Seminar",
+    image: "/images/activities/business-seminar-2024.jpg",
     date: "2024-02-15",
     location: "Монгол-Японы төв, Улаанбаатар",
   },
@@ -52,7 +52,7 @@ export const activities: Activity[] = [
     titleJp: "JUGAMOハロウィンパーティー2023",
     description:
       "Жугамо нийгэмлэгийн хамгийн анхны аймшгийн баяр. Гишүүд хөгжилтэй хувцас өмсөж, тоглоом наадаж, хамтдаа баярлалаа.",
-    image: "https://placehold.co/800x400/C41E3A/ffffff?text=Halloween+Party",
+    image: "/images/activities/halloween-2023.jpg",
     date: "2023-10-28",
     location: "Lounge Bar, Улаанбаатар",
   },
@@ -63,7 +63,7 @@ export const activities: Activity[] = [
     titleJp: "日立スタディツアー2023",
     description:
       "Ибараки мужийн Хитачи хотын үйлдвэрүүдтэй танилцаж, бизнесийн хамтын ажиллагааны боломжуудыг судлах аялал.",
-    image: "https://placehold.co/800x400/D4A843/ffffff?text=Hitachi+Tour",
+    image: "/images/activities/hitachi-study-tour-2023.jpg",
     date: "2023-11-15",
     location: "Хитачи хот, Ибараки муж, Япон",
   },

@@ -1,6 +1,6 @@
-import Image from "next/image";
 import Link from "next/link";
 import { type ReactNode } from "react";
+import ImageWithFallback from "./ImageWithFallback";
 
 interface CardProps {
   image?: string;
@@ -23,7 +23,7 @@ export default function Card({
     >
       {image && (
         <div className="relative aspect-[16/10] overflow-hidden">
-          <Image
+          <ImageWithFallback
             src={image}
             alt={imageAlt}
             fill

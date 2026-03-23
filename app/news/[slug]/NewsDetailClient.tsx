@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import ImageWithFallback from "@/components/ui/ImageWithFallback";
 import Link from "next/link";
 import Card from "@/components/ui/Card";
 import Button from "@/components/ui/Button";
@@ -84,13 +84,14 @@ export default function NewsDetailClient({ article, relatedNews }: Props) {
 
           {/* Hero image */}
           <div className="relative mt-6 aspect-[2/1] overflow-hidden rounded-xl">
-            <Image
+            <ImageWithFallback
               src={article.image}
               alt={title}
               fill
               className="object-cover"
               sizes="(max-width: 896px) 100vw, 896px"
               priority
+              fallbackSrc="https://placehold.co/800x400/1B365D/ffffff?text=JUGAMO"
             />
           </div>
 

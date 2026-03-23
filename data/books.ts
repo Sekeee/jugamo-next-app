@@ -6,7 +6,7 @@ export const books: Book[] = [
     title: "Болор-Эрдэнэ",
     titleJp: "ボロル・エルデネ",
     author: "Д. Нацагдорж",
-    cover: "https://placehold.co/300x400/1B365D/ffffff?text=Болор+Эрдэнэ",
+    cover: "/images/books/bolordene.jpg",
     description:
       "Монголын уран зохиолын алтан сангийн бүтээл. Монгол ба Японы уран зохиолын уламжлалыг холбосон онцгой ном.",
   },
@@ -15,7 +15,7 @@ export const books: Book[] = [
     title: "Сүмтэй бударын чулуу",
     titleJp: "寺院の石",
     author: "Б. Бааттар",
-    cover: "https://placehold.co/300x400/C41E3A/ffffff?text=Сүмтэй+бударын+чулуу",
+    cover: "/images/books/sumtei-budar.jpg",
     description:
       "Монголын түүх, соёлын тухай гүнзгий судалгааг Японы нүдээр харуулсан сонирхолтой бүтээл.",
   },
@@ -24,7 +24,7 @@ export const books: Book[] = [
     title: "Тунгалаг тамир",
     titleJp: "清らかなタミル",
     author: "Ч. Лодойдамба",
-    cover: "https://placehold.co/300x400/D4A843/ffffff?text=Тунгалаг+тамир",
+    cover: "/images/books/tungalag-tamir.jpg",
     description:
       "Монголын хамгийн алдартай романуудын нэг. Монголын нүүдэлчин ардын амьдрал, хайр дурлалын тухай өгүүлнэ.",
   },
@@ -33,7 +33,7 @@ export const books: Book[] = [
     title: "Японд суралцах тухай гарын авлага",
     titleJp: "日本留学ガイドブック",
     author: "ЖУГАМО нийгэмлэг",
-    cover: "https://placehold.co/300x400/1B365D/ffffff?text=Японд+суралцах+гарын+авлага",
+    cover: "/images/books/japan-guide.jpg",
     description:
       "Японд суралцахыг хүсэж буй Монгол оюутнуудад зориулсан дэлгэрэнгүй гарын авлага. Тэтгэлэг, виз, амьдрал, суралцах арга зэргийг багтаасан.",
   },

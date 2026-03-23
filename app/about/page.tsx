@@ -1,4 +1,4 @@
-import Image from "next/image";
+import ImageWithFallback from "@/components/ui/ImageWithFallback";
 import { boardMembers } from "@/data/members";
 import SectionHeading from "@/components/ui/SectionHeading";
 import {
@@ -49,12 +49,13 @@ function MemberCard({
   return (
     <div className="group text-center">
       <div className="relative mx-auto h-28 w-28 overflow-hidden rounded-full border-4 border-white shadow-md transition-shadow group-hover:shadow-lg sm:h-32 sm:w-32">
-        <Image
+        <ImageWithFallback
           src={member.image}
           alt={member.name}
           fill
           className="object-cover"
           sizes="128px"
+          fallbackSrc="https://placehold.co/200x200/1B365D/ffffff?text=JUGAMO"
         />
       </div>
       <h4 className="mt-3 text-sm font-bold text-foreground">{member.name}</h4>
@@ -128,12 +129,13 @@ export default function AboutPage() {
           <div className="rounded-2xl border border-border bg-white p-8 sm:p-10">
             <div className="flex flex-col items-center gap-6 sm:flex-row sm:items-start">
               <div className="relative h-24 w-24 shrink-0 overflow-hidden rounded-full border-4 border-primary/20 sm:h-28 sm:w-28">
-                <Image
+                <ImageWithFallback
                   src={president.image}
                   alt={president.name}
                   fill
                   className="object-cover"
                   sizes="112px"
+                  fallbackSrc="https://placehold.co/200x200/1B365D/ffffff?text=JUGAMO"
                 />
               </div>
               <div>

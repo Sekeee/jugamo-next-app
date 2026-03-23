@@ -1,4 +1,4 @@
-import Image from "next/image";
+import ImageWithFallback from "@/components/ui/ImageWithFallback";
 import { activities } from "@/data/activities";
 import SectionHeading from "@/components/ui/SectionHeading";
 import {
@@ -81,12 +81,13 @@ export default function ActivitiesPage() {
                     }`}
                   >
                     <div className="relative aspect-[16/9] overflow-hidden">
-                      <Image
+                      <ImageWithFallback
                         src={activity.image}
                         alt={activity.title}
                         fill
                         className="object-cover transition-transform duration-500 group-hover:scale-105"
                         sizes="(max-width: 768px) 100vw, 50vw"
+                        fallbackSrc="https://placehold.co/800x400/1B365D/ffffff?text=JUGAMO"
                       />
                     </div>
                     <div className="p-5 sm:p-6">

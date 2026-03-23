@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import ImageWithFallback from "@/components/ui/ImageWithFallback";
 import { galleryImages } from "@/data/gallery";
 import SectionHeading from "@/components/ui/SectionHeading";
 import Button from "@/components/ui/Button";
@@ -33,7 +33,7 @@ export default function GalleryPreview() {
                   : "aspect-square"
               }`}
             >
-              <Image
+              <ImageWithFallback
                 src={img.src}
                 alt={img.alt}
                 fill
@@ -43,6 +43,7 @@ export default function GalleryPreview() {
                     ? "(max-width: 640px) 100vw, 50vw"
                     : "(max-width: 640px) 50vw, 25vw"
                 }
+                fallbackSrc="https://placehold.co/600x400/1B365D/ffffff?text=JUGAMO"
               />
               <div className="absolute inset-0 bg-black/0 transition-colors duration-300 group-hover:bg-black/30" />
               <div className="absolute inset-0 flex items-end p-3 opacity-0 transition-opacity duration-300 group-hover:opacity-100">

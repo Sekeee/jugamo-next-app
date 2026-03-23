@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useCallback } from "react";
-import Image from "next/image";
+import ImageWithFallback from "@/components/ui/ImageWithFallback";
 import { galleryImages } from "@/data/gallery";
 import SectionHeading from "@/components/ui/SectionHeading";
 import Lightbox from "@/components/ui/Lightbox";
@@ -68,13 +68,14 @@ export default function GalleryPage() {
               onClick={() => openLightbox(index)}
               className="group relative mb-3 block w-full overflow-hidden rounded-lg sm:mb-4"
             >
-              <Image
+              <ImageWithFallback
                 src={img.src}
                 alt={img.alt}
                 width={600}
                 height={400}
                 className="w-full object-cover transition-transform duration-500 group-hover:scale-105"
                 sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
+                fallbackSrc="https://placehold.co/600x400/1B365D/ffffff?text=JUGAMO"
               />
               <div className="absolute inset-0 bg-black/0 transition-colors duration-300 group-hover:bg-black/30" />
               <div className="absolute inset-0 flex items-end p-3 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
