@@ -1,7 +1,12 @@
+"use client";
+
 import Button from "@/components/ui/Button";
 import { Users, GraduationCap } from "lucide-react";
+import { useLang } from "@/lib/LanguageContext";
 
 export default function HeroSection() {
+  const { lang } = useLang();
+
   return (
     <section className="relative overflow-hidden bg-secondary text-white">
       {/* Decorative background pattern */}
@@ -24,29 +29,37 @@ export default function HeroSection() {
             ЖУГАМО
           </h1>
           <p className="mt-3 text-xl font-medium text-white/90 sm:text-2xl">
-            Монгол дахь Японд сургууль төгсөгчдийн нийгэмлэг
+            {lang === "mn"
+              ? "Монгол дахь Японд сургууль төгсөгчдийн нийгэмлэг"
+              : "在モンゴル日本留学同窓会"}
           </p>
 
           {/* Description */}
           <p className="mt-6 max-w-lg text-base leading-relaxed text-white/70 sm:text-lg">
-            Японд суралцаж төгссөн Монгол иргэдийн хамтын нийгэмлэг. Бид
-            гишүүдийн хоорондын харилцааг бэхжүүлж, Монгол-Японы найрамдлыг
-            хөгжүүлэхэд хувь нэмрээ оруулж байна.
+            {lang === "mn"
+              ? "Японд суралцаж төгссөн Монгол иргэдийн хамтын нийгэмлэг. Бид гишүүдийн хоорондын харилцааг бэхжүүлж, Монгол-Японы найрамдлыг хөгжүүлэхэд хувь нэмрээ оруулж байна."
+              : "日本で学んだモンゴル人の同窓会です。会員間の交流を深め、モンゴルと日本の友好関係の発展に貢献しています。"}
           </p>
 
           {/* Stats */}
           <div className="mt-8 flex gap-8">
             <div>
               <p className="text-3xl font-bold text-accent">500+</p>
-              <p className="mt-1 text-sm text-white/60">Гишүүд</p>
+              <p className="mt-1 text-sm text-white/60">
+                {lang === "mn" ? "Гишүүд" : "会員"}
+              </p>
             </div>
             <div>
-              <p className="text-3xl font-bold text-accent">30</p>
-              <p className="mt-1 text-sm text-white/60">Жилийн түүх</p>
+              <p className="text-3xl font-bold text-accent">10+</p>
+              <p className="mt-1 text-sm text-white/60">
+                {lang === "mn" ? "Жилийн түүх" : "年の歴史"}
+              </p>
             </div>
             <div>
               <p className="text-3xl font-bold text-accent">50+</p>
-              <p className="mt-1 text-sm text-white/60">Арга хэмжээ</p>
+              <p className="mt-1 text-sm text-white/60">
+                {lang === "mn" ? "Арга хэмжээ" : "イベント"}
+              </p>
             </div>
           </div>
 
@@ -54,7 +67,7 @@ export default function HeroSection() {
           <div className="mt-10 flex flex-wrap gap-4">
             <Button href="/about" size="lg" className="gap-2">
               <Users className="h-4 w-4" />
-              Дэлгэрэнгүй
+              {lang === "mn" ? "Дэлгэрэнгүй" : "詳細"}
             </Button>
             <Button
               href="/members"
@@ -62,7 +75,7 @@ export default function HeroSection() {
               size="lg"
               className="border-white/30 text-white hover:bg-white/10 hover:text-white"
             >
-              Гишүүн болох
+              {lang === "mn" ? "Гишүүн болох" : "会員になる"}
             </Button>
           </div>
         </div>

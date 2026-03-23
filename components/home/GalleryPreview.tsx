@@ -1,18 +1,26 @@
+"use client";
+
 import Image from "next/image";
 import { galleryImages } from "@/data/gallery";
 import SectionHeading from "@/components/ui/SectionHeading";
 import Button from "@/components/ui/Button";
 import { ArrowRight } from "lucide-react";
+import { useLang } from "@/lib/LanguageContext";
 
 export default function GalleryPreview() {
+  const { lang } = useLang();
   const previewImages = galleryImages.slice(0, 8);
 
   return (
     <section className="bg-muted py-16 sm:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
-          title="Зургийн цомог"
-          subtitle="Арга хэмжээний дурсамжит зургууд"
+          title={lang === "mn" ? "Зургийн цомог" : "ギャラリー"}
+          subtitle={
+            lang === "mn"
+              ? "Арга хэмжээний дурсамжит зургууд"
+              : "イベントの思い出の写真"
+          }
         />
 
         <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4">
@@ -48,7 +56,7 @@ export default function GalleryPreview() {
 
         <div className="mt-10 text-center">
           <Button href="/gallery" variant="secondary" className="gap-2">
-            Бүх зураг
+            {lang === "mn" ? "Бүх зураг" : "すべての写真"}
             <ArrowRight className="h-4 w-4" />
           </Button>
         </div>
