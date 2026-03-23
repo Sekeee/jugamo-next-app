@@ -70,7 +70,7 @@ export default function HeroSection() {
               {lang === "mn" ? "Дэлгэрэнгүй" : "詳細"}
             </Button>
             <Button
-              href="/members"
+              href="https://forms.gle/g2AAkL2rX1jFKaCDA"
               variant="secondary"
               size="lg"
               className="border-white/30 text-white hover:bg-white/10 hover:text-white"

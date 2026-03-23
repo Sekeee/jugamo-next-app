@@ -3,8 +3,7 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Menu, X, Globe } from "lucide-react";
-import { useLang } from "@/lib/LanguageContext";
+import { Menu, X } from "lucide-react";
 
 const navLinks = [
   { href: "/", label: "Нүүр", labelJp: "ホーム" },
@@ -18,7 +17,6 @@ const navLinks = [
 export default function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-  const { lang, toggleLang } = useLang();
   const pathname = usePathname();
 
   useEffect(() => {
@@ -47,19 +45,9 @@ export default function Header() {
             ЖУГАМО
           </span>
           <span className="hidden text-xs leading-tight text-muted-foreground sm:block">
-            {lang === "mn" ? (
-              <>
-                Монгол дахь Японд
-                <br />
-                төгсөгчдийн нийгэмлэг
-              </>
-            ) : (
-              <>
-                モンゴル日本
-                <br />
-                同窓会
-              </>
-            )}
+            Монгол дахь Японд
+            <br />
+            төгсөгчдийн нийгэмлэг
           </span>
         </Link>
 
@@ -75,21 +63,13 @@ export default function Header() {
                   : "text-foreground/70 hover:bg-muted hover:text-foreground"
               }`}
             >
-              {lang === "mn" ? link.label : link.labelJp}
+              {link.label}
             </Link>
           ))}
         </nav>
 
-        {/* Right side: language switcher + mobile toggle */}
+        {/* Right side: mobile toggle */}
         <div className="flex items-center gap-2">
-          <button
-            onClick={toggleLang}
-            className="flex items-center gap-1.5 rounded-full border border-border px-3 py-1.5 text-xs font-medium text-foreground/70 transition-colors hover:border-primary hover:text-primary"
-          >
-            <Globe className="h-3.5 w-3.5" />
-            {lang === "mn" ? "日本語" : "MN"}
-          </button>
-
           <button
             onClick={() => setMobileOpen(!mobileOpen)}
             className="rounded-md p-2 text-foreground/70 hover:bg-muted lg:hidden"
@@ -117,7 +97,7 @@ export default function Header() {
                   : "text-foreground/70 hover:bg-muted hover:text-foreground"
               }`}
             >
-              {lang === "mn" ? link.label : link.labelJp}
+              {link.label}
             </Link>
           ))}
         </nav>

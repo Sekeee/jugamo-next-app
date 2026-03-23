@@ -35,12 +35,6 @@ export default function BooksPreview() {
                   fallbackSrc="https://placehold.co/300x400/1B365D/ffffff?text=Ном"
                 />
               </div>
-              <h3 className="mt-4 text-sm font-semibold text-foreground sm:text-base">
-                {lang === "mn" ? book.title : (book.titleJp || book.title)}
-              </h3>
-              <p className="mt-1 text-xs text-muted-foreground sm:text-sm">
-                {book.author}
-              </p>
             </div>
           ))}
         </div>

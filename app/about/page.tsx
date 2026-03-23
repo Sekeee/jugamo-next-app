@@ -19,12 +19,9 @@ export const metadata: Metadata = {
 const president = boardMembers.find((m) => m.role === "Ерөнхийлөгч")!;
 const boardDirectors = boardMembers.filter(
   (m) =>
+    m.role === "Дэд Ерөнхийлөгч" ||
     m.role === "Гүйцэтгэх захирал" ||
-    m.role === "Удирдах зөвлөлийн гишүүн" ||
-    m.role === "Мэдээлэл, харилцааны менежер"
-);
-const coordinationCouncil = boardMembers.filter((m) =>
-  m.role.includes("Зохицуулах")
+    m.role === "Удирдах зөвлөлийн гишүүн"
 );
 const supervisoryBoard = boardMembers.filter((m) =>
   m.role.includes("Хяналтын")
@@ -33,12 +30,9 @@ const supervisoryBoard = boardMembers.filter((m) =>
 const partners = [
   { name: "JICA Mongolia", nameJp: "JICAモンゴル" },
   { name: "Япон Улсын Элчин Сайдын Яам", nameJp: "在モンゴル日本国大使館" },
-  { name: "Mongolia-Japan Center", nameJp: "モンゴル日本センター" },
-  { name: "Түншийн холбоо нийгэмлэг", nameJp: "パートナーシップ協会" },
-  {
-    name: "Хитачи бүсийн үйлдвэрлэлийг дэмжих төв",
-    nameJp: "日立地区産業支援センター",
-  },
+  { name: "Нихон жин кай", nameJp: "日本人会" },
+  
+
 ];
 
 function MemberCard({
@@ -59,16 +53,7 @@ function MemberCard({
         />
       </div>
       <h4 className="mt-3 text-sm font-bold text-foreground">{member.name}</h4>
-      {member.nameJp && (
-        <p className="text-xs text-muted-foreground">{member.nameJp}</p>
-      )}
       <p className="mt-1 text-xs font-medium text-primary">{member.role}</p>
-      {member.roleJp && (
-        <p className="text-[10px] text-muted-foreground">{member.roleJp}</p>
-      )}
-      <p className="mx-auto mt-2 max-w-[200px] text-xs leading-relaxed text-muted-foreground">
-        {member.bio}
-      </p>
     </div>
   );
 }
@@ -164,22 +149,9 @@ export default function AboutPage() {
             title="Удирдах зөвлөл"
             subtitle="理事会"
           />
-          <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:grid-cols-4">
+          <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6">
             <MemberCard member={president} />
             {boardDirectors.map((member) => (
-              <MemberCard key={member.id} member={member} />
-            ))}
-          </div>
-        </section>
-
-        {/* Coordination Council */}
-        <section className="mb-16">
-          <SectionHeading
-            title="Зохицуулах зөвлөл"
-            subtitle="調整委員会"
-          />
-          <div className="flex justify-center gap-8">
-            {coordinationCouncil.map((member) => (
               <MemberCard key={member.id} member={member} />
             ))}
           </div>
@@ -191,7 +163,7 @@ export default function AboutPage() {
             title="Хяналтын зөвлөл"
             subtitle="監査委員会"
           />
-          <div className="flex justify-center gap-8">
+          <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:grid-cols-5">
             {supervisoryBoard.map((member) => (
               <MemberCard key={member.id} member={member} />
             ))}

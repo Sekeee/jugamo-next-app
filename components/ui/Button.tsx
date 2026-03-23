@@ -34,8 +34,13 @@ export default function Button({
   const classes = `inline-flex items-center justify-center rounded-lg font-medium transition-colors duration-200 ${variantClasses[variant]} ${sizeClasses[size]} ${className}`;
 
   if (href) {
+    const isExternal = href.startsWith("http");
     return (
-      <Link href={href} className={classes}>
+      <Link
+        href={href}
+        className={classes}
+        {...(isExternal && { target: "_blank", rel: "noopener noreferrer" })}
+      >
         {children}
       </Link>
     );

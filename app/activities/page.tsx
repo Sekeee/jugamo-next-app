@@ -75,11 +75,7 @@ export default function ActivitiesPage() {
                   )}
 
                   {/* Card */}
-                  <div
-                    className={`group overflow-hidden rounded-xl border border-border bg-white shadow-sm transition-shadow hover:shadow-lg md:w-1/2 ${
-                      isLeft ? "md:pr-8" : "md:pl-8"
-                    }`}
-                  >
+                  <div className="group overflow-hidden rounded-xl border border-border bg-white shadow-sm transition-shadow hover:shadow-lg md:w-1/2">
                     <div className="relative aspect-[16/9] overflow-hidden">
                       <ImageWithFallback
                         src={activity.image}

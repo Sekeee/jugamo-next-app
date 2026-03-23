@@ -33,27 +33,13 @@ export default function BooksPage() {
                   fallbackSrc="https://placehold.co/300x400/1B365D/ffffff?text=Ном"
                 />
                 {/* Hover overlay with description */}
-                <div className="absolute inset-0 flex items-end bg-gradient-to-t from-black/80 via-black/30 to-transparent p-4 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
-                  <p className="line-clamp-4 text-xs leading-relaxed text-white sm:text-sm">
+                <div className="absolute inset-0 flex items-center justify-center bg-black/70 p-5 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
+                  <p className="text-center text-xs leading-relaxed text-white sm:text-sm">
                     {book.description}
                   </p>
                 </div>
               </div>
 
-              {/* Info */}
-              <div className="mt-4 text-center">
-                <h3 className="text-sm font-bold text-foreground sm:text-base">
-                  {book.title}
-                </h3>
-                {book.titleJp && (
-                  <p className="mt-0.5 text-xs text-muted-foreground">
-                    {book.titleJp}
-                  </p>
-                )}
-                <p className="mt-1.5 text-xs text-muted-foreground sm:text-sm">
-                  {book.author}
-                </p>
-              </div>
             </div>
           ))}
         </div>
