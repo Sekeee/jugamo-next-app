@@ -41,7 +41,7 @@ export default function HeroSection() {
               <p className="mt-1 text-sm text-white/60">Гишүүд</p>
             </div>
             <div>
-              <p className="text-3xl font-bold text-accent">10+</p>
+              <p className="text-3xl font-bold text-accent">30</p>
               <p className="mt-1 text-sm text-white/60">Жилийн түүх</p>
             </div>
             <div>
